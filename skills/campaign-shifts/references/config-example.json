@@ -1,0 +1,44 @@
+{
+  "event": "حملة المثال",
+  "date": "الخميس 14 يناير 2027",
+  "place": "قاعة الفعاليات",
+  "color": "#1F5C57",
+  "home_university": ["المثال", "example"],
+  "sources": [
+    {
+      "file": "responses.xlsx",
+      "columns": {
+        "name": "الاسم الثلاثي بالعربي",
+        "phone": "رقم الجوال",
+        "university_id": "الرقم الجامعي",
+        "gender": "الجنس",
+        "age": "العمر",
+        "year": "السنة الدراسية",
+        "college": "الكلية",
+        "university": "الجامعة",
+        "team": "هل أنت عضو في الفريق؟",
+        "experience": "هل لديك خبرة سابقة؟",
+        "type": "كيف تحب تشارك؟",
+        "shift": "الوقت المناسب",
+        "preferences": ["الرغبة الأولى", "الرغبة الثانية"]
+      }
+    }
+  ],
+  "shifts": [
+    {"name": "الشفت الأول", "time": "4:00 - 7:00 م", "place": "البوابة 1", "match": ["4:00"]},
+    {"name": "الشفت الثاني", "time": "7:00 - 10:00 م", "place": "البوابة 1", "match": ["7:00 - 10:00"]}
+  ],
+  "roles": [
+    {"name": "ركن القلق", "type": "speaker", "count": 2, "match": ["القلق"]},
+    {"name": "ركن الاكتئاب", "type": "speaker", "count": 2, "match": ["الاكتئاب"]},
+    {"name": "المدخل والسير", "type": "organizer", "count": 3, "match": ["المدخل", "السير"]},
+    {"name": "قياس السكر والعلامات الحيوية", "type": "organizer", "count": 2, "match": ["السكر", "العلامات"], "colleges": ["طب", "تمريض"]},
+    {"name": "التصوير", "type": "organizer", "count": 1},
+    {"name": "التقديمات والمباشرة والرعاة", "type": "organizer", "count": 2, "match": ["التقديمات", "الرعاة"]}
+  ],
+  "weights": {"age": 25, "team": 25, "university": 25, "experience": 25},
+  "backup": {"speaker": 4, "organizer": 4},
+  "allow_both_shifts": false,
+  "exclude": [],
+  "fixed": []
+}

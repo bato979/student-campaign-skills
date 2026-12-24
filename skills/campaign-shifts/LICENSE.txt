@@ -1,0 +1,14 @@
+Student Campaign Skills
+Copyright (c) 2026 bato979
+https://github.com/bato979/student-campaign-skills
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+You may share and adapt it for non-commercial purposes, as long as you give
+appropriate credit, link to the license and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by-nc/4.0/
+
+SPDX-License-Identifier: CC-BY-NC-4.0

@@ -1,0 +1,92 @@
+{
+ "title": "[اسم الفعالية] | التسجيل",
+ "description": "[الوصف]",
+ "confirmation": "تم تسجيلك، نراك هناك.",
+ "items": [
+  {
+   "type": "text",
+   "title": "الاسم الثلاثي باللغة العربية",
+   "required": true
+  },
+  {
+   "type": "text",
+   "title": "الاسم الثلاثي باللغة الإنجليزية",
+   "required": true
+  },
+  {
+   "type": "choice",
+   "title": "الجنس",
+   "required": true,
+   "choices": [
+    "ذكر",
+    "أنثى"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "الرقم الجامعي",
+   "required": true,
+   "check": "digits"
+  },
+  {
+   "type": "text",
+   "title": "رقم الجوال",
+   "required": true,
+   "check": "mobile"
+  },
+  {
+   "type": "text",
+   "title": "البريد الإلكتروني",
+   "required": true,
+   "check": "email"
+  },
+  {
+   "type": "choice",
+   "title": "الكلية / التخصص",
+   "required": true,
+   "choices": [
+    "كلية الطب"
+   ],
+   "other": true
+  },
+  {
+   "type": "dropdown",
+   "title": "السنة الدراسية",
+   "required": true,
+   "choices": [
+    "السنة الأولى",
+    "السنة الثانية",
+    "السنة الثالثة",
+    "السنة الرابعة",
+    "السنة الخامسة",
+    "السنة السادسة"
+   ]
+  },
+  {
+   "type": "choice",
+   "title": "هل أنت ضمن الهيكلة؟",
+   "required": true,
+   "choices": [
+    "نعم",
+    "لا"
+   ]
+  },
+  {
+   "type": "page",
+   "title": "أسئلة الفعالية"
+  },
+  {
+   "type": "choice",
+   "title": "كيف عرفت عن الفعالية؟",
+   "required": true,
+   "choices": [
+    "واتساب",
+    "منصة X",
+    "إنستغرام",
+    "صديق",
+    "إعلان في الكلية"
+   ],
+   "other": true
+  }
+ ]
+}
